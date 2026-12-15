@@ -38,7 +38,7 @@ Automatically generated Mandarin and Cantonese dictionaries for use with Rikaita
 
 #### Other Languages
 
-[Kaikki To Rikaitan](https://github.com/Ajatt-Tools/kaikki-to-rikaitan/blob/master/downloads.md) - Wiktionaries in various languages converted to Rikaitan format.
+[Wiktionary to Rikaitan](https://ajatt-tools.github.io/wiktionary-to-rikaitan/download/) - Wiktionaries in various languages converted to Rikaitan format.
 
 ### Bulk Importing Dictionaries
 
