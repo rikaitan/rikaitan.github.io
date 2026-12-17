@@ -19,7 +19,13 @@ hide:
 
 </div>
 
+<div class="grid" markdown>
+
 [Get started](getting-started.md){ .md-button .md-button--stretch }
+
+[Join chat](https://ajatt.top/blog/join-our-community.html){ .md-button .md-button--stretch }
+
+</div>
 
 ---
 
