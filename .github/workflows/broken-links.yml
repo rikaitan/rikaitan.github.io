@@ -22,4 +22,12 @@ jobs:
         with:
           fail: true
           jobSummary: false
-          args: --verbose --no-progress './**/*.md' './**/*.html'
+          # Resolve /assets/ under docs/ and skip unpublished templates in overrides/.
+          # https://lychee.cli.rs/guides/cli/#--root-dir
+          args: >-
+            --verbose
+            --no-progress
+            --root-dir '${{ github.workspace }}/docs'
+            './docs/**/*.md'
+            './docs/**/*.html'
+            './README.md'
